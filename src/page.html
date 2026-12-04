@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en" data-waitlist-endpoint="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Saysso: your students' results on your sales page</title>
+<meta name="description" content="Saysso asks your students for their results and puts them on your sales page as a review wall that looks like you built it. Join the waitlist: $9 a month for life for the first 20 course creators.">
+<meta name="theme-color" content="#F6F8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1A13" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Let your students say so.">
+<meta property="og:description" content="Student results on your sales page, live in about five minutes. Founding price $9 a month for life, first 20 creators.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6A22 22 0 0 0 50 50Z' fill='%2312291C'/%3E%3Cpath d='M50 50A22 22 0 0 1 50 94Z' fill='%23F0612B'/%3E%3C/svg%3E">
+<!--FONTLINK-->
+<style>
+/*FONTFACE*/
+@font-face{font-family:"Bricolage Fallback";src:local("Arial");size-adjust:104%;ascent-override:92%;descent-override:26%;line-gap-override:0%}
+@font-face{font-family:"Instrument Fallback";src:local("Arial");size-adjust:97%;ascent-override:96%;descent-override:25%;line-gap-override:0%}
+:root{
+  --paper:#F6F8F4;--surface:#FFFFFF;--ink:#12291C;--leaf:#2E6A44;--stone:#55665A;--mist:#DCE3DA;
+  --pers:#F0612B;--pers-press:#F4784A;--pers-text:#B23F12;--pers-soft:#FDE6DC;--leaf-soft:#E3EEE5;--on-pers:#12291C;
+  --band:#12291C;--on-band:#F6F8F4;--band-soft:#A9C2B1;--band-line:#2C4636;
+  --display:"Bricolage Grotesque","Bricolage Fallback","Helvetica Neue",Arial,sans-serif;
+  --text:"Instrument Sans","Instrument Fallback","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r:14px;--ease:cubic-bezier(.16,1,.3,1);
+  --gutter:max(20px,env(safe-area-inset-left,0px));
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0E1A13;--surface:#16251B;--ink:#E8EFE6;--leaf:#8FC7A2;--stone:#A3B3A7;--mist:#2A3B30;
+  --pers:#FF7A45;--pers-press:#FF9466;--pers-text:#FF9466;--pers-soft:#3A2116;--leaf-soft:#1C3125;--on-pers:#0E1A13;
+  --band:#16251B;--on-band:#E8EFE6;--band-soft:#A3B3A7;--band-line:#2A3B30;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0E1A13;--surface:#16251B;--ink:#E8EFE6;--leaf:#8FC7A2;--stone:#A3B3A7;--mist:#2A3B30;
+  --pers:#FF7A45;--pers-press:#FF9466;--pers-text:#FF9466;--pers-soft:#3A2116;--leaf-soft:#1C3125;--on-pers:#0E1A13;
+  --band:#16251B;--on-band:#E8EFE6;--band-soft:#A3B3A7;--band-line:#2A3B30;color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:1.0625rem;line-height:1.55;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+::selection{background:var(--pers-soft);color:var(--ink)}
+input{caret-color:var(--pers)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--pers)}
+:focus-visible{outline:2px solid var(--pers);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;font-variation-settings:"opsz" 96}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:var(--gutter)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:10px;z-index:9;text-decoration:none}
+.skip:focus{top:12px}
+
+/* bar */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+.logo svg{width:30px;height:30px;flex:none}
+.word{font-family:var(--display);font-weight:800;font-size:1.65rem;letter-spacing:-.045em;line-height:1}
+.word span{color:var(--pers-text)}
+.bar-link{font-weight:550;font-size:.95rem;color:var(--stone);text-decoration:underline;text-decoration-color:var(--mist);padding:10px 2px}
+.bar-link:hover{color:var(--ink);text-decoration-color:var(--pers)}
+
+/* hero */
+.hero{padding-block:clamp(20px,5vw,56px) 0}
+.hero h1{font-size:clamp(3.1rem,8.6vw,6rem);font-weight:800;letter-spacing:-.04em;line-height:.94;max-width:none}
+.hero h1 em{display:block}
+@media (max-width:560px){.hero h1 em{display:inline}}
+.hero h1 em{font-style:normal;color:var(--pers-text)}
+.hero-row{display:grid;gap:clamp(20px,2.4vw,26px);margin-top:clamp(18px,2.6vw,28px);grid-template-columns:minmax(0,36rem)}
+.lede{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.5;color:var(--stone);max-width:34rem}
+.lede b{color:var(--ink);font-weight:600}
+
+/* form */
+.join{display:grid;gap:10px;max-width:34rem}
+.field{display:flex;gap:8px;background:var(--surface);border:1.5px solid var(--mist);border-radius:16px;padding:6px;
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease)}
+.field:focus-within{border-color:var(--ink);box-shadow:0 6px 20px -10px rgba(18,41,28,.35)}
+.field input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:1.0625rem;color:var(--ink);padding:14px 12px;border-radius:10px}
+.field input::placeholder{color:var(--stone);opacity:1}
+.field input:focus{outline:none}
+.btn{appearance:none;border:0;cursor:pointer;font:inherit;font-weight:650;font-size:1.0625rem;background:var(--pers);color:var(--on-pers);
+  border-radius:11px;padding:14px 22px;min-height:52px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:background-color .15s,transform .12s var(--ease)}
+.btn:hover{background:var(--pers-press)}
+.btn:active{transform:scale(.97)}
+.btn[aria-busy="true"]{cursor:progress;opacity:.8}
+.btn:focus-visible{outline-offset:2px;outline-color:var(--ink)}
+.fine{font-size:.9rem;color:var(--stone)}
+.fine b{color:var(--ink);font-weight:600}
+.msg{font-size:.92rem;min-height:1.4em;color:var(--pers-text)}
+.msg:empty{display:none}
+@media (max-width:480px){.field{flex-direction:column;padding:6px}.btn{padding:14px 18px}}
+
+.done{display:grid;gap:12px;max-width:34rem;background:var(--surface);border:1.5px solid var(--mist);border-radius:16px;padding:18px 18px 16px}
+.done[hidden]{display:none}
+.done h3{font-size:1.35rem;font-weight:750;letter-spacing:-.02em;display:flex;gap:10px;align-items:center}
+.done h3 svg{flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}
+.chips legend{font-size:.95rem;color:var(--stone);margin-bottom:8px;padding:0}
+.chip{appearance:none;font:inherit;font-size:.9rem;font-weight:550;border:1.5px solid var(--mist);background:var(--paper);color:var(--ink);
+  border-radius:999px;padding:7px 13px;cursor:pointer;transition:border-color .15s,background-color .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* wall */
+.wall-band{position:relative;margin-top:clamp(34px,5vw,56px);height:clamp(400px,46vw,540px);overflow:hidden;
+  -webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+.wall{position:absolute;left:50%;top:0;width:max(1360px,100%);transform:translateX(-50%);display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding-inline:16px;align-items:start}
+.col{display:grid;gap:16px}
+.card{background:var(--surface);border:1px solid var(--mist);border-radius:12px;padding:18px 18px 16px;display:grid;gap:10px}
+.outcome{font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.12;letter-spacing:-.015em;font-variation-settings:"opsz" 32;display:flex;gap:10px;align-items:baseline}
+.outcome::before{content:"";flex:none;width:9px;height:16px;border-radius:9px 0 0 9px;background:var(--pers);transform:translateY(1px)}
+.words{font-size:.97rem;line-height:1.5}
+.who{display:flex;gap:10px;align-items:center;font-size:.87rem;line-height:1.3}
+.av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.78rem;background:var(--leaf-soft);color:var(--leaf);flex:none}
+.who b{display:block;font-weight:600}
+.who small{color:var(--stone);font-size:.84rem}
+.disclose{font-size:.8rem;color:var(--stone)}
+.video{position:relative;aspect-ratio:16/10;border-radius:8px;background:linear-gradient(160deg,var(--leaf-soft),var(--mist));display:grid;place-items:center}
+.play{width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.play::after{content:"";border-left:13px solid var(--paper);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.len{position:absolute;right:8px;bottom:8px;font-size:.72rem;background:var(--ink);color:var(--paper);padding:2px 6px;border-radius:6px;font-variant-numeric:tabular-nums}
+.new{justify-self:start;display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;color:var(--leaf);background:var(--leaf-soft);border-radius:999px;padding:3px 9px 3px 7px}
+.new i{width:7px;height:7px;border-radius:50%;background:var(--leaf)}
+.incoming{border-color:var(--leaf);box-shadow:0 10px 30px -18px rgba(18,41,28,.5)}
+.wall-note{text-align:center;font-size:.84rem;color:var(--stone);margin-top:8px;padding-inline:var(--gutter)}
+.motion .col.live{transition:transform 1.1s var(--ease)}
+.motion .incoming .new i{animation:ping 1.6s var(--ease) 1.4s 2}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(46,106,68,.5)}100%{box-shadow:0 0 0 9px rgba(46,106,68,0)}}
+
+/* sections */
+section{padding-block:clamp(72px,10vw,128px)}
+.sec-head{display:grid;gap:14px;max-width:44rem;margin-bottom:clamp(36px,5vw,56px)}
+.sec-head h2{font-size:clamp(2.2rem,5.4vw,3.6rem);font-weight:780;letter-spacing:-.035em;line-height:1}
+.sec-head p{font-size:1.15rem;color:var(--stone);max-width:38rem}
+
+/* steps */
+.steps{display:grid;gap:clamp(40px,6vw,72px);counter-reset:s}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center}
+.step:nth-child(2) .step-art{order:-1}
+.step-copy{display:grid;gap:12px;max-width:min(30rem,100%);min-width:0}
+.step h3{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:750;letter-spacing:-.025em;line-height:1.05}
+.step p{color:var(--stone)}
+.step-art{background:var(--surface);border:1px solid var(--mist);border-radius:18px;padding:clamp(20px,3.4vw,36px);min-width:0}
+@media (max-width:860px){.step{grid-template-columns:minmax(0,1fr)}.step:nth-child(2) .step-art{order:0}}
+
+.ask{display:grid;gap:12px}
+.ask-label{font-size:.85rem;color:var(--stone)}
+.ask-link{display:flex;align-items:center;gap:10px;border:1.5px solid var(--mist);border-radius:12px;padding:8px 8px 8px 14px;background:var(--paper);min-width:0}
+.ask-link code{font-family:var(--mono);font-size:.9rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ask-link span{font-size:.85rem;font-weight:600;background:var(--ink);color:var(--paper);border-radius:8px;padding:7px 11px;flex:none}
+.ask-q{display:grid;gap:6px;margin:6px 0 0;padding:0;list-style:none;font-size:.95rem}
+.ask-q li{display:flex;gap:10px;align-items:baseline}
+.ask-q li::before{content:"";flex:none;width:7px;height:12px;border-radius:7px 0 0 7px;background:var(--pers)}
+
+.phone{width:min(300px,100%);margin:0 auto;border:9px solid var(--ink);border-radius:34px;background:var(--surface);padding:20px 16px;display:grid;gap:12px;font-size:.9rem}
+.pbar{display:flex;gap:4px}.pbar i{flex:1;height:4px;border-radius:4px;background:var(--mist)}.pbar i.on{background:var(--pers)}
+.prow{display:flex;justify-content:space-between;font-size:.78rem;color:var(--stone)}
+.pq{font-family:var(--display);font-weight:700;font-size:1.2rem;line-height:1.15;letter-spacing:-.01em}
+.pfield{border:1.5px solid var(--mist);border-radius:10px;padding:11px;min-height:84px;background:var(--paper)}
+.pghost{border:1.5px solid var(--mist);border-radius:12px;padding:10px;text-align:center;font-weight:600;font-size:.86rem}
+.pcheck{display:flex;gap:8px;align-items:flex-start;font-size:.78rem;color:var(--stone)}
+.pcheck b{flex:none;width:15px;height:15px;border-radius:4px;background:var(--leaf);margin-top:2px}
+.pbtn{background:var(--pers);color:var(--on-pers);font-weight:700;border-radius:12px;padding:12px;text-align:center}
+
+.snippet{display:grid;gap:14px}
+.code{font-family:var(--mono);font-size:.84rem;line-height:1.6;background:var(--ink);color:#DCE3DA;border-radius:12px;padding:16px 18px;overflow-x:auto;white-space:pre}
+:root[data-theme="dark"] .code{background:#0B140F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .code{background:#0B140F}}
+.code .t{color:#FF9466}.code .a{color:#A9D3B6}.code .s{color:#F6F8F4}
+.platforms{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.platforms li{font-size:.84rem;border:1px solid var(--mist);border-radius:999px;padding:4px 11px;background:var(--paper)}
+
+/* results first */
+.versus{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center}
+.plain{display:grid;gap:10px;background:var(--surface);border:1px dashed var(--mist);border-radius:12px;padding:18px;color:var(--stone);transform:rotate(-1.2deg)}
+.stars{display:flex;gap:3px}.stars svg{width:16px;height:16px;fill:#C9B458}
+.plain p{font-size:1rem}
+.cap{font-size:.84rem;color:var(--stone);margin-top:10px}
+.big-card{padding:clamp(22px,3vw,30px)}
+.big-card .outcome{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:780;letter-spacing:-.03em;line-height:1.02}
+.big-card .outcome::before{width:13px;height:24px;border-radius:13px 0 0 13px}
+.big-card .words{font-size:1.06rem}
+.anatomy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:clamp(32px,5vw,48px);padding-top:24px;border-top:1px solid var(--mist)}
+.anatomy div{display:grid;gap:4px}
+.anatomy b{font-family:var(--display);font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+.anatomy p{color:var(--stone);font-size:.98rem}
+@media (max-width:760px){.versus{grid-template-columns:1fr}.anatomy{grid-template-columns:1fr}}
+
+/* fits */
+.hosts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.host{border:1px solid var(--mist);border-radius:14px;overflow:hidden;background:var(--surface);display:grid;grid-template-rows:auto 1fr}
+.host-bar{display:flex;gap:6px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--mist);font-size:.76rem;color:var(--stone)}
+.host-bar i{width:8px;height:8px;border-radius:50%;background:var(--mist)}
+.host-bar span{margin-left:6px;font-family:var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.host-body{padding:20px;display:grid;gap:14px;align-content:start}
+.host-body .ph{font-size:1.3rem;font-weight:700;line-height:1.1}
+.host .card .outcome{font-size:1.1rem}
+.h-serif .host-body{background:#FBF7F2;color:#2A1A1F;font-family:Georgia,"Times New Roman",serif}
+.h-serif .card{background:#fff;border-color:#E9DED3;font-family:Georgia,"Times New Roman",serif}
+.h-serif .card .outcome{font-family:Georgia,"Times New Roman",serif;letter-spacing:0}
+.h-serif .card .outcome::before{background:#7A1F3D}
+.h-serif .av{background:#F3E3E8;color:#7A1F3D}.h-serif small{color:#6B5A5F}
+.h-clean .host-body{background:#F4F6FA;color:#14213D;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.h-clean .card{background:#fff;border-color:#DDE3EE;border-radius:6px;font-family:inherit}
+.h-clean .card .outcome{font-family:inherit;letter-spacing:-.01em}
+.h-clean .card .outcome::before{background:#1F4FD8}
+.h-clean .av{background:#E3EAFB;color:#1F4FD8}.h-clean small{color:#55607A}
+.h-dark .host-body{background:#141414;color:#F1EDE6;font-family:"Helvetica Neue",Arial,sans-serif}
+.h-dark .card{background:#1F1F1F;border-color:#333;border-radius:18px;font-family:inherit}
+.h-dark .card .outcome{font-family:inherit}
+.h-dark .card .outcome::before{background:#E7C35A}
+.h-dark .av{background:#2D2A22;color:#E7C35A}.h-dark small{color:#A9A39A}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:clamp(28px,4vw,40px)}
+.facts div{display:grid;gap:4px}
+.facts b{font-family:var(--display);font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+.facts p{color:var(--stone);font-size:.98rem}
+@media (max-width:860px){.hosts{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+
+/* founding */
+.founding{background:var(--band);color:var(--on-band);border-radius:clamp(0px,2vw,28px);margin-inline:clamp(0px,1.6vw,24px)}
+.founding .inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.price{font-family:var(--display);font-weight:800;letter-spacing:-.045em;line-height:.9;font-size:clamp(4.5rem,13vw,8.5rem);display:flex;align-items:flex-start;gap:4px}
+.price b{font-weight:inherit}
+.price small{font-size:.32em;letter-spacing:-.02em;margin-top:.35em}
+.price span{font-size:.24em;letter-spacing:-.01em;align-self:flex-end;margin-bottom:.5em;font-weight:650}
+.founding h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:760;letter-spacing:-.03em;line-height:1.05;margin-top:18px}
+.founding .sub{color:var(--band-soft);margin-top:12px;max-width:28rem}
+.founding .join{margin-top:6px}
+.founding .field{background:var(--paper);border-color:var(--band-line)}
+.founding .fine{color:var(--band-soft)}
+.founding .fine b{color:var(--on-band)}
+.founding .msg{color:#FFB08F}
+.founding .done{color:var(--ink)}
+.slots{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;max-width:22rem;margin-top:22px}
+.slots i{aspect-ratio:1;border-radius:50% 0 0 50%;background:transparent;border:1.5px solid var(--band-line);border-right:0}
+.slots-cap{font-size:.86rem;color:var(--band-soft);margin-top:10px}
+.faq{display:grid;margin-top:clamp(24px,4vw,40px);border-top:1px solid var(--band-line)}
+.faq details{border-bottom:1px solid var(--band-line)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--band-soft);border-bottom:2px solid var(--band-soft);transform:rotate(45deg);margin-top:4px;flex:none;transition:transform .25s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg);margin-top:9px}
+.faq details p{color:var(--band-soft);padding-bottom:16px;max-width:36rem}
+@media (max-width:860px){.founding .inner{grid-template-columns:1fr}}
+
+footer{padding-block:48px 56px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.9rem;color:var(--stone)}
+footer .logo svg{width:22px;height:22px}footer .word{font-size:1.25rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#join-email">Skip to the waitlist</a>
+<div class="wrap">
+  <header class="bar">
+    <a class="logo" href="#top" aria-label="Saysso home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6A22 22 0 0 0 50 50Z" fill="var(--ink)"/><path d="M50 50A22 22 0 0 1 50 94Z" fill="var(--pers)"/></svg>
+      <span class="word" aria-hidden="true">says<span>so</span></span>
+    </a>
+    <a class="bar-link" href="#founding">$9 founding price</a>
+  </header>
+</div>
+
+<main id="top">
+  <div class="hero wrap">
+    <h1>Let your students <em>say&nbsp;so.</em></h1>
+    <div class="hero-row">
+      <p class="lede">Saysso asks your students what changed for them and puts their results on your sales page as a review wall that looks like you built it. <b>Live in about five minutes.</b></p>
+      <div>
+        <form class="join" data-source="hero" novalidate>
+          <label class="sr" for="join-email">Your email</label>
+          <div class="field">
+            <input id="join-email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" autocapitalize="off" placeholder="you@yourcourse.com" required aria-describedby="hero-fine hero-msg">
+            <button class="btn" type="submit">Save my founding spot</button>
+          </div>
+          <p class="fine" id="hero-fine"><b>$9 a month for life</b> for the first 20 creators. No card to join the list.</p>
+          <p class="msg" id="hero-msg" role="status" aria-live="polite"></p>
+        </form>
+        <div class="done" hidden tabindex="-1"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wall-band" role="region" aria-label="Example review wall">
+    <div class="wall">
+      <div class="col">
+        <article class="card"><p class="outcome">12 discovery calls booked in one week</p><p class="words">The DM scripts felt awkward at first, then they just worked.</p><p class="who"><span class="av" aria-hidden="true">DS</span><span><b>Dev S.</b><small>Client Magnet · Fall cohort</small></span></p></article>
+        <article class="card"><p class="outcome">Finally finished a course I bought</p><p class="words">Short lessons, real homework. I'd started six courses before this and finished none.</p><p class="who"><span class="av" aria-hidden="true">AL</span><span><b>Ana L.</b><small>Freelance Launch</small></span></p></article>
+      </div>
+      <div class="col">
+        <article class="card"><p class="outcome">Got my first client in 3 weeks</p><p class="words">I'd been stuck at zero for a year. Week two I rewrote my offer, and by week three a past colleague signed for a $900 package.</p><p class="who"><span class="av" aria-hidden="true">PR</span><span><b>Priya R.</b><small>Freelance Launch · Spring cohort</small></span></p></article>
+        <article class="card"><p class="outcome">Signed 3 clients from one post</p><p class="words">I used the hook formula on a LinkedIn post and my inbox filled up.</p><p class="who"><span class="av" aria-hidden="true">LN</span><span><b>Lena N.</b><small>Client Magnet</small></span></p></article>
+      </div>
+      <div class="col live">
+        <article class="card incoming"><span class="new"><i></i>Just in</span><p class="outcome">Made back the course fee in my first week</p><p class="words">The outreach lesson landed me a $600 project five days in.</p><p class="who"><span class="av" aria-hidden="true">KC</span><span><b>Kai C.</b><small>Freelance Launch · Spring cohort</small></span></p></article>
+        <article class="card"><div class="video" aria-hidden="true"><span class="play"></span><span class="len">0:48</span></div><p class="outcome">Quit my agency job by month four</p><p class="who"><span class="av" aria-hidden="true">MK</span><span><b>Marcus K.</b><small>Freelance Launch · Winter cohort</small></span></p><p class="disclose">Captions on · Transcript available</p></article>
+      </div>
+      <div class="col">
+        <article class="card"><p class="outcome">Doubled my rates without losing a client</p><p class="words">The pricing module alone paid for the course. I sent the new rate card on a Monday and nobody blinked.</p><p class="who"><span class="av" aria-hidden="true">JT</span><span><b>Jo T.</b><small>Pricing Lab</small></span></p><p class="disclose">Jo got a free coaching call for sharing this.</p></article>
+        <article class="card"><p class="outcome">First $5k month</p><p class="words">I didn't think coaching could pay like this while I still had a day job.</p><p class="who"><span class="av" aria-hidden="true">RB</span><span><b>Rafa B.</b><small>Coach Accelerator</small></span></p></article>
+      </div>
+      <div class="col">
+        <article class="card"><p class="outcome">Launched in 30 days, not 6 months</p><p class="words">The checklist kept me honest. I shipped the ugly version and it sold.</p><p class="who"><span class="av" aria-hidden="true">TO</span><span><b>Tess O.</b><small>Launch Sprint</small></span></p></article>
+        <article class="card"><p class="outcome">Raised my coaching price from $150 to $400</p><p class="words">Clients said yes faster at the new price, which I still can't explain.</p><p class="who"><span class="av" aria-hidden="true">NW</span><span><b>Nia W.</b><small>Pricing Lab · Summer cohort</small></span></p></article>
+      </div>
+    </div>
+  </div>
+  <p class="wall-note">An example wall. These students and results are made up to show how it looks.</p>
+
+  <section id="how" class="wrap" aria-labelledby="how-h">
+    <div class="sec-head">
+      <h2 id="how-h">From one link to a live wall</h2>
+      <p>Your happy students are already in your DMs and inbox. Saysso gets their words onto the page where buyers decide, with about five minutes of your time.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-copy">
+          <h3>Send students one link</h3>
+          <p>Name your course, pick the questions, copy the link. Post it in your community or drop it in an email. Students don't need an account.</p>
+        </div>
+        <div class="step-art ask" aria-hidden="true">
+          <span class="ask-label">Your ask link</span>
+          <div class="ask-link"><code>getsaysso.com/ask/freelance-launch</code><span>Copy link</span></div>
+          <ul class="ask-q">
+            <li>What changed for you after the course?</li>
+            <li>What almost stopped you from joining?</li>
+            <li>Anything you'd tell someone on the fence?</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-copy">
+          <h3>Students answer on their phone</h3>
+          <p>They write first and add a video only if they want. Every question can be skipped. Consent is in plain English. If you give a reward for sharing, the form says so up front, and so does the card.</p>
+        </div>
+        <div class="step-art" aria-hidden="true">
+          <div class="phone">
+            <div class="pbar"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            <div class="prow"><span>Question 2 of 4</span><span>Skip</span></div>
+            <div class="pq">What changed for you after the course?</div>
+            <div class="pfield">I got my first client three weeks in…</div>
+            <div class="pghost">Add a video too (optional)</div>
+            <div class="pcheck"><b></b><span>Priya can show my name, words and photo on her website.</span></div>
+            <div class="pbtn">Next</div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-copy">
+          <h3>Paste one line, and you're live</h3>
+          <p>Approve the reviews you want, then paste one line where the wall should go. Every new review you approve shows up on its own.</p>
+        </div>
+        <div class="step-art snippet">
+          <pre class="code"><span class="t">&lt;script</span> <span class="a">src</span>=<span class="s">"https://getsaysso.com/wall.js"</span>
+        <span class="a">data-wall</span>=<span class="s">"freelance-launch"</span> <span class="a">async</span><span class="t">&gt;&lt;/script&gt;</span></pre>
+          <p class="fine">We're writing step-by-step guides for:</p>
+          <ul class="platforms"><li>Kajabi</li><li>Teachable</li><li>Thinkific</li><li>Podia</li><li>WordPress</li><li>Carrd</li><li>Framer</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="wrap" aria-labelledby="results-h">
+    <div class="sec-head">
+      <h2 id="results-h">The result goes on top</h2>
+      <p>A buyer gives your reviews a few seconds. Five yellow stars don't tell them much. A result they can picture does.</p>
+    </div>
+    <div class="versus">
+      <div>
+        <div class="plain">
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.6 6 .6-4.5 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L1.4 7.7l6-.6z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.6 6 .6-4.5 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L1.4 7.7l6-.6z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.6 6 .6-4.5 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L1.4 7.7l6-.6z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.6 6 .6-4.5 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L1.4 7.7l6-.6z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.6 6 .6-4.5 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L1.4 7.7l6-.6z"/></svg></div>
+          <p>"Amazing course!! Learned so much, highly recommend to anyone."</p>
+          <p class="fine">Sarah</p>
+        </div>
+        <p class="cap">What most sales pages show</p>
+      </div>
+      <div>
+        <article class="card big-card">
+          <p class="outcome">Got my first client in 3 weeks</p>
+          <p class="words">I'd been stuck at zero for a year. Week two I rewrote my offer, and by week three a past colleague signed for a $900 package.</p>
+          <p class="who"><span class="av" aria-hidden="true">PR</span><span><b>Priya R.</b><small>Freelance Launch · Spring cohort</small></span></p>
+        </article>
+        <p class="cap">A Saysso card: the student's own result, their words, then who they are</p>
+      </div>
+    </div>
+    <div class="anatomy">
+      <div><b>You pick the headline</b><p>The bold line is a phrase from the student's own answer. You choose it, you don't rewrite it.</p></div>
+      <div><b>Tag by course or cohort</b><p>Show only Pricing Lab reviews on the Pricing Lab page.</p></div>
+      <div><b>Rewards are always shown</b><p>If a student got something for sharing, the card says so. That's what US FTC rules on endorsements expect, and buyers can see you've got nothing to hide.</p></div>
+    </div>
+  </section>
+
+  <section id="fits" class="wrap" aria-labelledby="fits-h">
+    <div class="sec-head">
+      <h2 id="fits-h">It looks like part of your page</h2>
+      <p>The wall picks up your page's font and colours, so it never looks bolted on. Here's the same review on three different sales pages.</p>
+    </div>
+    <div class="hosts" aria-hidden="true">
+      <div class="host h-serif"><div class="host-bar"><i></i><i></i><i></i><span>thewritingdesk.co/course</span></div><div class="host-body"><p class="ph">What students say</p><div class="card"><p class="outcome">Got my first client in 3 weeks</p><p class="who"><span class="av">PR</span><span><b>Priya R.</b><small>Freelance Launch</small></span></p></div></div></div>
+      <div class="host h-clean"><div class="host-bar"><i></i><i></i><i></i><span>launchlab.io/program</span></div><div class="host-body"><p class="ph">Results from the last cohort</p><div class="card"><p class="outcome">Got my first client in 3 weeks</p><p class="who"><span class="av">PR</span><span><b>Priya R.</b><small>Freelance Launch</small></span></p></div></div></div>
+      <div class="host h-dark"><div class="host-bar"><i></i><i></i><i></i><span>studio-mara.com/coaching</span></div><div class="host-body"><p class="ph">In their words</p><div class="card"><p class="outcome">Got my first client in 3 weeks</p><p class="who"><span class="av">PR</span><span><b>Priya R.</b><small>Freelance Launch</small></span></p></div></div></div>
+    </div>
+    <div class="facts">
+      <div><b>No iframe by default</b><p>Cards sit in your page, so they inherit your styles and read well on phones.</p></div>
+      <div><b>Built to stay light</b><p>Our target for the wall script is under 10 KB, so your sales page stays fast.</p></div>
+      <div><b>Nothing jumps</b><p>The wall reserves its space before it loads, so your page doesn't shift under a reader's thumb.</p></div>
+    </div>
+  </section>
+
+  <section id="founding" class="founding" aria-labelledby="founding-h">
+    <div class="wrap inner">
+      <div>
+        <p class="price"><span class="sr">$9 a month</span><small aria-hidden="true">$</small><b aria-hidden="true">9</b><span aria-hidden="true">/month</span></p>
+        <h2 id="founding-h">For life, for the first 20 creators</h2>
+        <p class="sub">Join the waitlist now. When Saysso opens, we'll email you in sign-up order, and the first 20 who start keep $9 a month for life.</p>
+        <div class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="slots-cap">20 founding spots</p>
+      </div>
+      <div>
+        <form class="join" data-source="founding" novalidate>
+          <label class="sr" for="join-email-2">Your email</label>
+          <div class="field">
+            <input id="join-email-2" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" autocapitalize="off" placeholder="you@yourcourse.com" required aria-describedby="f-fine f-msg">
+            <button class="btn" type="submit">Save my founding spot</button>
+          </div>
+          <p class="fine" id="f-fine">No card to join. We'll only email you about Saysso.</p>
+          <p class="msg" id="f-msg" role="status" aria-live="polite"></p>
+        </form>
+        <div class="done" hidden tabindex="-1"></div>
+        <div class="faq">
+          <details><summary>When can I start using it?</summary><p>Saysso is being built now. We'll email the waitlist in order as spots open. We won't promise a date we can't keep.</p></details>
+          <details><summary>Do my students need an account?</summary><p>No. They open your link, answer in their own words, and can add a video if they want to.</p></details>
+          <details><summary>Will it work on my course platform?</summary><p>If your sales page lets you add custom code, yes. Some platforms, like Skool and Stan, don't allow that, so for those we're planning a review page you can link to instead.</p></details>
+          <details><summary>What if I change my mind?</summary><p>Joining the list costs nothing and commits you to nothing. Every email has an unsubscribe link.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap">
+  <footer>
+    <a class="logo" href="#top" aria-label="Saysso home"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6A22 22 0 0 0 50 50Z" fill="var(--ink)"/><path d="M50 50A22 22 0 0 1 50 94Z" fill="var(--pers)"/></svg><span class="word" aria-hidden="true">says<span>so</span></span></a>
+    <span>Reviews for course creators and coaches. Let your students say so.</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* One moment of motion: a new review arrives at the top of the wall.
+     The column moves by transform only, so nothing on the page shifts. */
+  var live=document.querySelector(".col.live"),incoming=live&&live.querySelector(".incoming");
+  if(live&&incoming&&!reduce){
+    var lift=incoming.getBoundingClientRect().height+16;
+    live.style.transform="translateY(-"+lift+"px)";
+    root.classList.add("motion");
+    setTimeout(function(){live.style.transform="translateY(0)";},1200);
+  }
+
+  /* Waitlist */
+  var EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var dbReady=null;
+  function getDb(){
+    if(dbReady)return dbReady;
+    if(!(window.claude&&typeof window.claude.use==="function"))return Promise.resolve(null);
+    dbReady=Promise.race([window.claude.use("db"),new Promise(function(r){setTimeout(function(){r(null)},10000)})]).catch(function(){return null});
+    return dbReady;
+  }
+  setTimeout(getDb,0);
+  function hash(s){
+    if(window.crypto&&crypto.subtle&&window.TextEncoder){
+      return crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)).then(function(b){
+        return Array.prototype.map.call(new Uint8Array(b),function(x){return("0"+x.toString(16)).slice(-2)}).join("").slice(0,32);});
+    }
+    var h=0;for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return Promise.resolve("e"+(h>>>0).toString(16));
+  }
+  function save(email,source,extra){
+    var entry={email:email,source:source,page:"landing-v1",createdAt:new Date().toISOString()};
+    if(extra)for(var k in extra)entry[k]=extra[k];
+    var endpoint=root.getAttribute("data-waitlist-endpoint")||"";
+    if(endpoint){
+      var hd={"Content-Type":"application/json"},key=root.getAttribute("data-waitlist-key");if(key)hd.apikey=key;
+      return fetch(endpoint,{method:"POST",headers:hd,body:JSON.stringify(entry)})
+        .then(function(r){if(!r.ok)throw new Error("http "+r.status);return {kind:"endpoint"}});
+    }
+    return getDb().then(function(db){
+      if(!db)throw {code:"no_store"};
+      return hash(email).then(function(id){
+        var ref=db.doc("waitlist/"+id);
+        return (extra?ref.update(extra):ref.set(entry)).then(function(){return {kind:"db"}});
+      });
+    });
+  }
+  var PLATFORMS=["Kajabi","Teachable","Thinkific","Podia","Skool","Stan","WordPress","Carrd","Framer","Somewhere else"];
+  function showDone(form,email){
+    var done=form.nextElementSibling;
+    done.textContent="";
+    var h=document.createElement("h3");
+    h.innerHTML='<svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6A22 22 0 0 0 50 50Z" fill="currentColor"/><path d="M50 50A22 22 0 0 1 50 94Z" fill="var(--pers)"/></svg>';
+    h.appendChild(document.createTextNode("You're on the list."));
+    var p=document.createElement("p");p.className="fine";
+    p.textContent="We'll email "+email+" when your spot opens.";
+    var fs=document.createElement("fieldset");fs.className="chips";
+    var lg=document.createElement("legend");lg.textContent="One quick thing: where's your sales page? It tells us which setup guide to write first.";
+    fs.appendChild(lg);
+    var note=document.createElement("p");note.className="fine";note.setAttribute("role","status");
+    PLATFORMS.forEach(function(name){
+      var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=name;b.setAttribute("aria-pressed","false");
+      b.addEventListener("click",function(){
+        fs.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
+        b.setAttribute("aria-pressed","true");
+        save(email,form.getAttribute("data-source"),{platform:name}).then(function(){note.textContent="Thanks. Noted: "+name+".";},function(){note.textContent="Couldn't save that, but you're still on the list.";});
+      });
+      fs.appendChild(b);
+    });
+    done.appendChild(h);done.appendChild(p);done.appendChild(fs);done.appendChild(note);
+    form.hidden=true;done.hidden=false;done.focus({preventScroll:true});
+  }
+  document.querySelectorAll("form.join").forEach(function(form){
+    var input=form.querySelector("input"),btn=form.querySelector("button"),msg=form.querySelector(".msg"),label=btn.textContent;
+    input.addEventListener("input",function(){if(input.getAttribute("aria-invalid")){input.removeAttribute("aria-invalid");msg.textContent="";}});
+    form.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(btn.getAttribute("aria-busy")==="true")return;
+      var email=input.value.trim().toLowerCase();
+      if(!EMAIL.test(email)){
+        input.setAttribute("aria-invalid","true");
+        msg.textContent=email?"That email looks incomplete. Check for a typo and try again.":"Add your email to save your spot.";
+        input.focus();return;
+      }
+      msg.textContent="";btn.setAttribute("aria-busy","true");btn.textContent="Saving…";
+      save(email,form.getAttribute("data-source")).then(function(){
+        btn.removeAttribute("aria-busy");btn.textContent=label;input.value="";
+        showDone(form,email);
+      },function(err){
+        btn.removeAttribute("aria-busy");btn.textContent=label;
+        msg.textContent=(err&&err.code==="no_store")
+          ? "This copy of the page isn't connected to the waitlist yet, so your email wasn't saved."
+          : "Your email didn't save because the connection dropped. Try again in a moment.";
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
